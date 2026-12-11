@@ -5,21 +5,21 @@
 class Debi < Formula
   desc "Command-line interface for the Debi API"
   homepage "https://debi.pro"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/debipro/cli/releases/download/v0.2.0/debi_0.2.0_mac-os_x86_64.tar.gz"
-      sha256 "62206d70754029838869a539fc0ce4e5137b2429284c0e0814606b50910ad042"
+      url "https://github.com/debipro/cli/releases/download/v0.3.0/debi_0.3.0_mac-os_x86_64.tar.gz"
+      sha256 "b5f67072b20a7d9e408dea96475cb2a2d0fd6cdb3b1c1b53b4c23ec0b3dba375"
 
       define_method(:install) do
         bin.install "debi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/debipro/cli/releases/download/v0.2.0/debi_0.2.0_mac-os_arm64.tar.gz"
-      sha256 "acd7141f43baf632d4605fbd12bd7ad9f408a3531c75418abb3730ff66aa0df3"
+      url "https://github.com/debipro/cli/releases/download/v0.3.0/debi_0.3.0_mac-os_arm64.tar.gz"
+      sha256 "ab92a14c863f505de7db563aa3e7077416a3db165dfb20ab40252d834917760e"
 
       define_method(:install) do
         bin.install "debi"
@@ -29,15 +29,15 @@ class Debi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/debipro/cli/releases/download/v0.2.0/debi_0.2.0_linux_x86_64.tar.gz"
-      sha256 "22cecf12135fc356bc1510ffc48e3447a1c304a8f59af6a13c83c2913aa3dcac"
+      url "https://github.com/debipro/cli/releases/download/v0.3.0/debi_0.3.0_linux_x86_64.tar.gz"
+      sha256 "2ca27faab58b51650c1d533500dcd3e6d8293ccb399ebd80984f1620393ee328"
       define_method(:install) do
         bin.install "debi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/debipro/cli/releases/download/v0.2.0/debi_0.2.0_linux_arm64.tar.gz"
-      sha256 "76565ab7ffa5cd3e61e7ea37512ace30ca9bf4e97eea7632a183924cdcf4891a"
+      url "https://github.com/debipro/cli/releases/download/v0.3.0/debi_0.3.0_linux_arm64.tar.gz"
+      sha256 "0e9013ebf4b63958abcde972dbc2518df9311c7f6a8578c956e682dfc5702077"
       define_method(:install) do
         bin.install "debi"
       end
